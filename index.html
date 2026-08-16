@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foldline · 产品目录小程序 UI 设计稿</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./interactions.css" />
+    <link rel="stylesheet" href="./order-details.css" />
+    <link rel="stylesheet" href="./service-cart.css" />
+    <link rel="stylesheet" href="./visitor-auth.css" />
+    <link rel="stylesheet" href="./client-navigation.css" />
+    <link rel="stylesheet" href="./ui-fixes.css" />
+    <link rel="stylesheet" href="./address-management.css" />
+    <link rel="stylesheet" href="./profile-layout.css" />
+    <link rel="stylesheet" href="./search-results.css" />
+    <link rel="stylesheet" href="./cart-list-actions.css" />
+    <link rel="stylesheet" href="./admin-products.css" />
+    <link rel="stylesheet" href="./admin-detail-status.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">F</span><span>FOLDLINE</span><small>产品目录小程序 · UI 设计稿</small></div>
+        <div class="view-switch" role="tablist" aria-label="切换设计稿视图">
+          <button class="switch-btn active" data-view="visitor">未注册用户</button>
+          <button class="switch-btn" data-view="customer">已注册客户</button>
+          <button class="switch-btn" data-view="admin">公司管理端</button>
+        </div>
+        <div class="topbar-meta"><span class="status-dot"></span>交互原型 · V1.0</div>
+      </header>
+
+      <main>
+        <section class="intro">
+          <div>
+            <p class="eyebrow">B2B WHOLESALE CATALOG</p>
+            <h1>把看款、订货<br /><em>变成一件轻松的事。</em></h1>
+            <p class="intro-copy">简约、克制、可信赖。为批发客户打造的新品看款与订货工作台。</p>
+          </div>
+          <div class="palette-card">
+            <span class="palette-label">视觉关键词</span>
+            <div class="palette-row"><i class="swatch ink"></i><i class="swatch sand"></i><i class="swatch clay"></i><i class="swatch sage"></i></div>
+            <p>暖白底 · 深墨字 · 陶土色行动 · 低饱和辅助</p>
+          </div>
+        </section>
+
+        <section id="customer-view" class="design-view">
+          <div class="view-heading"><div><span class="section-index">01</span><h2>客户小程序</h2></div><p>Mobile · 390 × 844</p></div>
+          <div class="customer-grid">
+            <article class="phone-frame">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="mobile-status"><span>9:41</span><span>▮▮▮ ◔</span></div>
+                <div class="mobile-header"><div><span class="tiny-kicker">GOOD MORNING, LI</span><h3>今日看款</h3></div><div class="mobile-header-actions"><button class="cart-trigger" data-open-cart aria-label="打开购物车">🛒<b>3</b></button><button class="avatar">李</button></div></div>
+                <div class="hero-card"><div><span class="hero-tag">NEW SEASON · 2026</span><h4>秋冬新款<br /><strong>轻盈，依然有型。</strong></h4><button class="light-btn" data-action="apply">申请查看 <span>→</span></button></div><div class="fabric-shape"></div></div>
+                <div class="section-row"><div><span class="tiny-kicker">CURATED FOR YOU</span><h3>本季精选</h3></div><button class="text-btn">查看全部</button></div>
+                <div class="product-scroll">
+                  <div class="product-card"><div class="product-art art-1"><span>01</span></div><div class="product-meta"><strong>柔光廓形衬衫</strong><span>F-2601 · 真丝混纺</span><b>¥ 368</b></div></div>
+                  <div class="product-card"><div class="product-art art-2"><span>02</span></div><div class="product-meta"><strong>羊毛双面呢外套</strong><span>F-2608 · 羊毛 90%</span><b>¥ 1,280</b></div></div>
+                </div>
+                <div class="section-row compact"><div><span class="tiny-kicker">IN STOCK NOW</span><h3>现货旧款</h3></div><button class="text-btn">筛选</button></div>
+                <div class="stock-row"><div class="mini-art art-3"></div><div><strong>松弛感针织开衫</strong><span>F-2517 · 现货 28 件</span></div><b>¥ 298</b></div>
+                <nav class="mobile-nav"><a class="selected">⌂<span>首页</span></a><a>⌕<span>看款</span></a><a class="nav-cart">🛒<b>3</b><span>购物车</span></a><a>☏<span>消息</span></a><a>◉<span>我的</span></a></nav>
+              </div>
+            </article>
+
+            <div class="annotation-column">
+              <div class="note"><span>01</span><div><strong>新品权限入口</strong><p>把“申请查看”放在首屏，明确新品是一个需要公司审批的特权动作。</p></div></div>
+              <div class="note"><span>02</span><div><strong>布料色卡商品图</strong><p>不依赖复杂摄影也能保持目录质感；正式上线可替换为真实商品图。</p></div></div>
+              <div class="note"><span>03</span><div><strong>信息分层</strong><p>名称、面料、价格三层信息固定节奏，适合快速扫款与批量下单。</p></div></div>
+              <div class="flow-card"><span class="tiny-kicker">CLIENT FLOW</span><div class="flow-line"><b>申请</b><i>→</i><b>授权</b><i>→</i><b>看款</b><i>→</i><b>下单</b></div><p>有效期到期后，客户可再次申请新品查看权限。</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="visitor-view" class="design-view active-view">
+          <div class="view-heading"><div><span class="section-index">00</span><h2>未注册用户</h2></div><p>First visit · Registration gate</p></div>
+          <div class="customer-grid visitor-grid">
+            <article class="phone-frame visitor-phone">
+              <div class="phone-notch"></div>
+              <div class="phone-screen visitor-screen">
+                <div class="mobile-status"><span>9:41</span><span>▮▮▮ ◔</span></div>
+                <div class="visitor-logo"><span class="brand-mark">F</span><span>FOLDLINE</span></div>
+                <div class="visitor-visual"><div class="visitor-orb"></div><span>WHOLESALE<br />EDITIONS · 2026</span></div>
+                <div class="visitor-copy"><span class="tiny-kicker">A PRIVATE CATALOG FOR RETAILERS</span><h3>先成为会员，<br /><em>再开始看款。</em></h3><p>为批发客户提供新品预览、现货目录和便捷订货服务。</p></div>
+                <button class="visitor-primary" data-open-register>注册成为会员 <span>→</span></button>
+                <button class="visitor-secondary" data-open-login>已有账号，直接登录</button>
+                <div class="visitor-note"><span>●</span> 注册信息将由公司人工审核 · 仅对已审核客户开放商品价格与库存</div>
+                <div class="visitor-bottom"><span>FOLDLINE © 2026</span><span>隐私政策　用户协议</span></div>
+              </div>
+            </article>
+            <div class="annotation-column visitor-notes">
+              <div class="note"><span>01</span><div><strong>首屏只做一个动作</strong><p>未注册用户不直接展示价格、库存或新品图片，先明确“注册成为会员”的主路径。</p></div></div>
+              <div class="note"><span>02</span><div><strong>审核预期透明</strong><p>在注册按钮附近说明人工审核和权限边界，减少用户提交后的不确定感。</p></div></div>
+              <div class="note"><span>03</span><div><strong>已有账号快速回流</strong><p>老客户通过“直接登录”进入已注册首页，不重复填写资料。</p></div></div>
+              <div class="flow-card visitor-flow"><span class="tiny-kicker">FIRST VISIT FLOW</span><div class="flow-line"><b>注册</b><i>→</i><b>审核</b><i>→</i><b>授权看款</b></div><p>注册完成后进入等待审核状态；审核通过后才能看到价格、库存和新品申请入口。</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="admin-view" class="design-view">
+          <div class="view-heading"><div><span class="section-index">02</span><h2>公司管理端</h2></div><p>Desktop · 1440 × 960</p></div>
+          <div class="admin-window">
+            <aside class="admin-sidebar"><div class="admin-brand"><span class="brand-mark">F</span><div><strong>FOLDLINE</strong><small>OPERATIONS</small></div></div><div class="side-group"><span class="side-label">工作台</span><a class="side-active">▦ <span>经营概览</span></a><a>◫ <span>订单审核</span><em>12</em></a><a>◎ <span>客户管理</span></a></div><div class="side-group"><span class="side-label">商品与内容</span><a>◇ <span>商品目录</span></a><a>▤ <span>商品分类</span></a><a>◌ <span>新品权限</span><em>6</em></a><a>✦ <span>消息中心</span></a></div><div class="side-bottom"><a>⚙ <span>设置</span></a><div class="user-chip"><span class="avatar small">林</span><div><strong>林小姐</strong><small>管理员</small></div><span>···</span></div></div></aside>
+            <div class="admin-main"><div class="admin-top"><div><span class="tiny-kicker">SUNDAY, AUG 16, 2026</span><h3>早上好，林小姐 <span>✦</span></h3></div><div class="admin-actions"><button class="outline-btn">⌕ 搜索</button><button class="icon-btn">♢</button><button class="avatar">林</button></div></div><div class="metric-grid"><div class="metric-card"><span>今日销售额</span><strong>¥ 28,640</strong><b class="up">↑ 12.8%</b><div class="sparkline"><i style="height:30%"></i><i style="height:48%"></i><i style="height:35%"></i><i style="height:62%"></i><i style="height:53%"></i><i style="height:78%"></i><i style="height:92%"></i></div></div><div class="metric-card"><span>待审核订单</span><strong>12 <small>笔</small></strong><b class="warm">需要处理</b><div class="metric-icon clay-icon">↗</div></div><div class="metric-card"><span>客户欠款</span><strong>¥ 86,420</strong><b class="muted">28 位客户</b><div class="metric-icon sage-icon">◒</div></div><div class="metric-card"><span>新品查看申请</span><strong>6 <small>条</small></strong><b class="up">本周 +3</b><div class="metric-icon ink-icon">✦</div></div></div><div class="admin-columns"><div class="panel"><div class="panel-head"><div><span class="tiny-kicker">LATEST ACTIVITY</span><h4>最近订单</h4></div><button class="text-btn">查看全部 →</button></div><table><thead><tr><th>客户</th><th>订单号</th><th>金额</th><th>状态</th></tr></thead><tbody><tr><td><span class="table-avatar">陈</span>陈女士 · 杭州</td><td>FL260816-008</td><td><strong>¥ 4,860</strong></td><td><span class="pill pending">待审核</span></td></tr><tr><td><span class="table-avatar peach">王</span>王先生 · 石家庄</td><td>FL260816-007</td><td><strong>¥ 12,280</strong></td><td><span class="pill approved">已审核</span></td></tr><tr><td><span class="table-avatar sage">周</span>周女士 · 成都</td><td>FL260815-006</td><td><strong>¥ 6,420</strong></td><td><span class="pill shipping">待发货</span></td></tr><tr><td><span class="table-avatar violet">林</span>林先生 · 广州</td><td>FL260815-005</td><td><strong>¥ 3,280</strong></td><td><span class="pill done">已完成</span></td></tr></tbody></table></div><div class="panel chart-panel"><div class="panel-head"><div><span class="tiny-kicker">SALES OVERVIEW</span><h4>销售趋势</h4></div><button class="filter-btn">近 30 天⌄</button></div><div class="chart"><div class="y-labels"><span>40k</span><span>30k</span><span>20k</span><span>10k</span><span>0</span></div><div class="chart-area"><div class="gridline"></div><div class="gridline"></div><div class="gridline"></div><div class="gridline"></div><svg viewBox="0 0 500 180" preserveAspectRatio="none" aria-label="销售趋势折线图"><path class="chart-fill" d="M0,142 C42,124 55,133 83,110 S130,125 165,86 S220,104 250,76 S310,93 339,58 S390,81 420,42 S465,59 500,24 L500,180 L0,180 Z"></path><path class="chart-line" d="M0,142 C42,124 55,133 83,110 S130,125 165,86 S220,104 250,76 S310,93 339,58 S390,81 420,42 S465,59 500,24"></path><circle cx="420" cy="42" r="5"></circle></svg><div class="x-labels"><span>07/18</span><span>07/25</span><span>08/01</span><span>08/08</span><span>08/16</span></div></div></div></div></div><div class="quick-row"><div class="quick-card"><div class="quick-icon">＋</div><div><strong>拍照上新</strong><span>手机端快速维护商品</span></div><button>→</button></div><div class="quick-card"><div class="quick-icon warm-bg">✓</div><div><strong>审核新品权限</strong><span>还有 6 条申请待处理</span></div><button>→</button></div><div class="quick-card"><div class="quick-icon sage-bg">⌁</div><div><strong>客户消息</strong><span>3 条未读咨询</span></div><button>→</button></div></div></div>
+          </div>
+        </section>
+      </main>
+
+      <div id="prototype-modal" class="prototype-modal" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal></div>
+        <section class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+          <button class="modal-close" data-close-modal aria-label="关闭">×</button>
+          <div id="modal-content"></div>
+        </section>
+      </div>
+      <div id="toast" class="toast" role="status">操作已完成</div>
+      <footer class="footer"><span>FOLDLINE / PRODUCT CATALOG</span><span>Minimal · Clear · Trustworthy</span></footer>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>

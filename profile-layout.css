@@ -1,0 +1,9 @@
+/* Keep the account menu readable on narrow mobile sheets. */
+.profile-menu button{display:flex;align-items:center;gap:12px;min-height:52px;padding:13px 0;line-height:1.35;white-space:nowrap;overflow:hidden}
+.profile-menu button::before{content:'•';color:#c8cbc4;font-size:16px;line-height:1;flex:0 0 8px}
+.profile-menu button[data-open-orders]::before,.profile-menu button[data-open-favorites]::before{color:#bd6548}
+.profile-menu button>span{display:block;min-width:0;max-width:62%;margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right;line-height:1.35}
+.profile-menu button>span::first-letter{font-size:inherit}
+.profile-menu button[data-open-orders]>span,.profile-menu button[data-open-favorites]>span{font-weight:500}
+@media(max-width:600px){.profile-menu button{min-height:50px;font-size:11px}.profile-menu button>span{max-width:55%}}
+@media(max-width:600px){.prototype-modal .modal-sheet,.prototype-modal.wide .modal-sheet{left:16px;right:16px;top:16px;bottom:16px;width:auto!important;max-height:none;transform:none;padding:24px 18px;border-radius:22px;overflow:auto}.prototype-modal .modal-title{max-width:calc(100% - 38px);overflow-wrap:anywhere}.prototype-modal .modal-copy{max-width:100%;overflow-wrap:anywhere}}

@@ -1,0 +1,4 @@
+/* Keep the decorative garment silhouette inside the small cart thumbnail. */
+.cart-art,.line-art{position:relative;overflow:hidden}
+.cart-trigger{font-family:Arial,'Noto Sans SC',sans-serif;font-size:17px}
+.nav-cart{font-family:Arial,'Noto Sans SC',sans-serif;font-size:17px}
